@@ -11,8 +11,10 @@
 
 ## 下载与校验说明
 
-1. 前往 [Releases](https://github.com/worksduke/tiezi-releases/releases) 或官网 [版本更新页](https://tiezi.ai/updates) 获取最新版 `Tiezi-MT5-Setup-<version>-x64.exe` 与同名 `.sha256` 文件。
-2. 如当前网络直连 GitHub 较慢，可复制安装包原始 GitHub 下载链接，在前缀拼接您信任的 HTTPS 加速中转地址（如 `gh-proxy`）下载。
+1. 推荐前往官网 [版本更新页](https://tiezi.ai/updates) 查看所有已发布版本（支持按渠道与架构筛选及翻页）。
+2. 如当前网络直连 GitHub 较慢：
+   - 在官网版本更新页：展开对应版本下方的「加速中转 / GitHub 原始直链」折叠区，可直接点击默认加速链接下载，或按需更换加速中转域名 / 复制该版本的 GitHub 原始直链（**请勿直接复制官网「下载」跳转按钮地址**）。
+   - 在本 GitHub 仓库的 [Releases](https://github.com/worksduke/tiezi-releases/releases) 页面：复制对应版本 Assets 下的 `.exe` 直链并拼接您信任的 HTTPS 加速前缀（如 `https://gh-proxy.com/`）。
 3. **完整性校验**：
    - 下载完成后，可在 PowerShell 中运行 `Get-FileHash .\Tiezi-MT5-Setup-<version>-x64.exe -Algorithm SHA256`，与官网页面及 `.sha256` 文件比对一致；
    - 单文件安装程序在解压与安装前也会自动验证内嵌载荷 SHA-256 与全目录 ECDSA P-256 离线签名清单，任何 1 字节篡改均会被立即拒绝。
